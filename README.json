@@ -19,7 +19,7 @@
             "open_issues": 169,
             "owner": "sanic-org",
             "repo": "sanic",
-            "stars": 18638,
+            "stars": 18637,
             "topics": [
               "api-server",
               "asgi",
@@ -46,7 +46,7 @@
             "id": 13258039,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-28T19:46:38Z",
+            "last_commit": "2026-11-29T18:59:22Z",
             "open_issues": 345,
             "owner": "aio-libs",
             "repo": "aiohttp",
@@ -76,11 +76,11 @@
             "id": 92946971,
             "language": "Python",
             "license": "BSD-3-Clause",
-            "last_commit": "2026-11-28T13:53:35Z",
+            "last_commit": "2026-11-29T13:14:35Z",
             "open_issues": 108,
             "owner": "Kludex",
             "repo": "uvicorn",
-            "stars": 11173,
+            "stars": 11175,
             "topics": [
               "asgi",
               "asyncio",
@@ -128,7 +128,7 @@
             "open_issues": 1,
             "owner": "python-websockets",
             "repo": "websockets",
-            "stars": 5746,
+            "stars": 5747,
             "topics": [
               "python",
               "python3",
@@ -244,7 +244,7 @@
             "id": 13559106,
             "language": "Python",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-28T19:58:10Z",
+            "last_commit": "2026-11-29T04:05:40Z",
             "open_issues": 291,
             "owner": "crossbario",
             "repo": "crossbar",
@@ -744,7 +744,7 @@
             "open_issues": 1,
             "owner": "python-websockets",
             "repo": "websockets",
-            "stars": 5746,
+            "stars": 5747,
             "topics": [
               "python",
               "python3",
@@ -769,8 +769,8 @@
             "id": 15503123,
             "language": "Python",
             "license": "EPL-2.0",
-            "last_commit": "2026-11-28T20:47:20Z",
-            "open_issues": 5,
+            "last_commit": "2026-11-29T09:19:36Z",
+            "open_issues": 6,
             "owner": "ronf",
             "repo": "asyncssh",
             "stars": 1770,
@@ -881,10 +881,10 @@
             "language": "Python",
             "license": "BSD-3-Clause",
             "last_commit": "2026-11-27T13:44:47Z",
-            "open_issues": 168,
+            "open_issues": 170,
             "owner": "scrapy",
             "repo": "scrapy",
-            "stars": 65669,
+            "stars": 65695,
             "topics": [
               "crawler",
               "crawling",
@@ -1074,7 +1074,7 @@
             "open_issues": 178,
             "owner": "MagicStack",
             "repo": "uvloop",
-            "stars": 11951,
+            "stars": 11954,
             "topics": [
               "async",
               "async-await",
@@ -1106,7 +1106,7 @@
             "open_issues": 343,
             "owner": "python-trio",
             "repo": "trio",
-            "stars": 7367,
+            "stars": 7368,
             "topics": [
               "async",
               "async-await",
@@ -1270,7 +1270,7 @@
             "open_issues": 73,
             "owner": "Tinche",
             "repo": "aiofiles",
-            "stars": 3272,
+            "stars": 3271,
             "topics": [
               "asyncio"
             ]
@@ -1438,7 +1438,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T20:55:25.753Z",
+    "last_updated": "2026-11-29T21:17:39.224Z",
     "original_repository_info": {
       "archived": false,
       "description": "😎 Python Asyncio 精选资源列表，囊括了网络框架，库，软件等资源",
